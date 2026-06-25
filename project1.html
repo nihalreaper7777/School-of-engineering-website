@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        project-1(SOE)
+    </title>
+
+    <link rel="stylesheet" href="project1.css">
+
+</head>
+
+<body>
+    <!-- background mage,visual appealing -->
+    <div class="background-image">
+        <div class="header">
+            <div class="left-part">
+                <!-- logo+school name -->
+                <img class="logo" src="jnu_school_of_engineering_logo.jpeg">
+                <div class="school-name" id="home">
+                    SCHOOL OF ENGINEERING
+                </div>
+            </div>
+            <div class="right-part">
+                <!-- address with embedded map link -->
+                <div class="location">
+                    <a href="https://maps.app.goo.gl/ic58azwYLtLTMDBB9" target="_blank" title="visit location">
+                        School of Engineering, Jawaharlal Nehru University,
+                    </a>
+                </div>
+                <div class="address">
+                    <h5>New Delhi-110067, India</h5>
+
+                </div>
+
+            </div>
+
+
+        </div>
+        <!-- navigation bar -->
+        <div class="nav-bar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#department">Department</a>
+            <a href="#faculties">Faculties</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <!-- layered text -->
+
+        <div class="hero-text">
+            <h1>
+                Welcome to School of Engineering
+            </h1>
+            <p>
+                Creating the engineers of tomorrow through innovation and excellence.
+            </p>
+
+        </div>
+        <!-- about section -->
+    </div>
+    <div class="about">
+        <h2 class="about-title">
+            About Us
+        </h2>
+        <p class="about-description" id="about">School of Engineering, Jawaharlal Nehru University is a young and
+            promising school offering one-of-a-kind, B.Tech program in Engineering.
+            The mission of this new school is to produce a new brand of engineers, one who is aware of the world around
+            them and is able to leverage cutting edge skills to solve socially relevant problems.
+
+        </p>
+    </div>
+    <!-- department section,card grid format -->
+    <div class="department" id="department">
+        <h2 class="d-overview">Department Overview</h2>
+    </div>
+    <div class="department-grid">
+        <div class="department-card1  h_effect">
+            <div class="department-name">
+                Computer science
+            </div>
+            <div>
+                <p class="department-description">Programming, AI, Data Science, Software Development,cyber security ,
+                    cloud computing, machine
+                    learning, big data, internet of things, robotics, and more.</p>
+            </div>
+        </div>
+        <div class="department-card2 h_effect">
+            <div class="department-name">
+                Mechanical Engineering
+            </div>
+            <div>
+                <p class="department-description">Design, Manufacturing, Testing, and Maintenance of Mechanical Systems.
+                </p>
+            </div>
+        </div>
+
+        <div class="department-card3  h_effect">
+            <div class="department-name">
+                Electronics and Communication Departemnt
+            </div>
+            <div>
+                <p class="department-description">Design, Manufacturing, Testing, and Maintenance of Mechanical Systems.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- faculty section -->
+    <div class="faculty-section" id="faculties">
+        <h2 class="f-overview">Faculty Members</h2>
+        <div class="faculty-grid">
+            <div class="faculty-card1 f-effect">
+                <div><img class="faculty-image" src="pf1.webp"></div>
+                <div class="faculty-name">
+                    Dr. Raj Sharma
+                </div>
+                <p><strong>DEPARTMENT-- </strong> Computer Engineering</p>
+                <div class="faculty-designation"><strong>Designation-- </strong> Professor</div>
+                <div class="faculty-email"><a href="mailto:raj234@example.com" target="_blank"><strong>Email-- </strong>
+                        raj234@example.com</a></div>
+                <a class="profile-button" href="#"
+                    onclick="alert('Faculty profile page is coming soon!'); return false;">
+                    View Profile
+                </a>
+
+            </div>
+            <div class="faculty-card2 f-effect">
+                <div><img class="faculty-image" src="pf3.jpeg"></div>
+                <div class="faculty-name">
+                    Dr. Priya Singh
+                </div>
+                <p><strong>DEPARTMENT-- </strong> Mechanical Engineering</p>
+                <div class="faculty-designation"><strong>Designation-- </strong> Professor</div>
+                <div class="faculty-email"><a href="mailto:priya234@example.com" target="_blank"><strong>Email--
+                        </strong> priya234@example.com</a></div>
+                <a class="profile-button" href="#"
+                    onclick="alert('Faculty profile page is coming soon!'); return false;">
+                    View Profile
+                </a>
+            </div>
+            <div class="faculty-card3 f-effect">
+                <div><img class="faculty-image" src="pf2.jpeg"></div>
+                <div class="faculty-name">
+                    Dr. Amit Verma
+                </div>
+                <p><strong>DEPARTMENT-- </strong> Electronics and Communication</p>
+                <div class="faculty-designation"><strong>Designation-- </strong> Professor and HOD</div>
+                <div class="faculty-email"><a href="mailto:amit234@example.com" target="_blank"><strong>Email--
+                        </strong> amit234@example.com</a></div>
+                <a class="profile-button" href="#"
+                    onclick="alert('Faculty profile page is coming soon!'); return false;">
+                    View Profile
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- query section//contact us -->
+    <div class="contact-section" id="contact">
+        <h2 class="contact-title">Contact Us</h2>
+        <form id="contact-form">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+
+            <label for="department">Department</label>
+            <select id="department-select">
+
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Mechanical Engineering</option>
+                <option>Electronics & Communication</option>
+
+            </select>
+
+            <label for="message">Your Query</label>
+            <textarea id="message" rows="6" placeholder="Write your query here..."></textarea>
+
+            <button type="submit" class="submit-button">
+                Submit Query
+            </button>
+
+        </form>
+
+    </div>
+    <!-- footer section -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-left">
+
+                <h2>School of Engineering</h2>
+
+                <p>
+                    Jawaharlal Nehru University
+                </p>
+
+                <p>
+                    New Delhi - 110067
+                </p>
+
+            </div>
+
+            <div class="footer-center">
+
+                <h3 class="footer-center-title">Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#department">Departments</a>
+                <a href="#faculties">Faculty</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-right">
+
+                <h3>Contact</h3>
+
+                <p>Email: soe@jnu.ac.in</p>
+
+                <p>Phone: +91 11 2670 XXXX</p>
+
+                <p>New Delhi, India</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="copyright">
+
+            © 2026 School of Engineering, JNU.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+    <script src="project1.js"></script>
+</body>
+
+</html>

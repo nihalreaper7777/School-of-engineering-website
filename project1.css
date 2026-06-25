@@ -1,0 +1,633 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 100%;
+
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.1);
+  gap: 60px;
+  backdrop-filter: blur(5px);
+
+
+  padding: 16px;
+
+  z-index: 100;
+  margin-top: 0px;
+}
+
+.nav-bar a {
+  color: rgb(61, 53, 53);
+  text-decoration: none;
+  font-size: 20px;
+  margin: 0%;
+
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  z-index: 100;
+
+
+  background-color: #0d1b3d;
+  color: white;
+  margin-bottom: 0%;
+}
+
+.left-part {
+  display: flex;
+  align-items: center;
+  margin: 0%;
+
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+
+
+.school-name {
+  font-size: 49px;
+  font-weight: bold;
+
+
+
+}
+
+.right-part {
+  text-align: right;
+  line-height: 20px;
+  margin: 0%;
+
+}
+
+.address {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 27px;
+
+}
+
+.location a {
+  color: white;
+  text-decoration: none;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.location a:hover {
+  color: rgba(239, 235, 235, 0.7);
+}
+
+.location {
+  position: relative;
+  display: inline-block;
+
+}
+
+.background-image {
+  height: 100vh;
+  z-index: -1;
+
+  background-image: url("jnu1.webp");
+
+  background-size: cover;
+
+  background-position: center;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 18px;
+  text-shadow: 0px 4px 7px black;
+  transition: transform .15s;
+
+}
+
+.hero-text:hover {
+
+  transform:
+    translate(-50%, -50%) scale(1.05);
+
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px 40px;
+  margin-top: 77px;
+  margin-left: 47px;
+  box-shadow: #15203b 10px 8px 22px;
+  margin-right: 47px;
+  transition: transform 0.15s;
+  margin-bottom: 77px;
+}
+
+.about:hover {
+  transform: translateY(-10px);
+}
+
+.about-title {
+  padding-left: 15px;
+  font-size: 40px;
+
+}
+
+.about-description {
+
+  font-size: 24px;
+  font-family: 'Arial Narrow Bold', sans-serif;
+  padding-left: 13px;
+  max-width: 850px;
+  padding-top: 10px;
+
+}
+
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr)
+}
+
+.department-name {
+  font-size: 30px;
+  font-weight: bold
+}
+
+.department-description {
+  font-size: 22px;
+}
+
+.d-overview {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 20px;
+
+}
+
+.h_effect:hover {
+  transform: translateY(-6px);
+}
+
+.h_effect {
+  transition: 0.18s;
+  border: none;
+
+  background: rgb(255, 253, 253);
+  margin-right: 10px;
+  padding: 25px;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0px 3px 10px rgba(54, 37, 37, 0.77);
+
+}
+
+.department-card1 {
+  margin-left: 10px;
+}
+
+.f-overview {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+
+}
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+
+
+}
+
+.f-effect {
+
+  background: rgba(210, 207, 207, 0.104);
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .5);
+  transition: 0.15s;
+
+}
+
+.f-effect:hover {
+  transform: translateY(-6px);
+  background-color: rgb(240, 236, 236);
+}
+
+.faculty-image {
+  width: 120px;
+
+
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  margin-bottom: 18px;
+
+}
+
+.faculty-name {
+
+  font-size: 24px;
+
+  font-weight: bold;
+  margin-bottom: 6px;
+
+}
+
+.faculty-designation {
+
+  color: gray;
+
+  font-size: 18px;
+  margin-top: 6px;
+  margin-bottom: 6px
+}
+
+.faculty-department {
+
+  font-size: 18px;
+
+}
+
+.faculty-email a {
+
+  text-decoration: none;
+
+  color: #003366;
+
+}
+
+.faculty-email a:hover {
+
+  text-decoration: underline;
+
+}
+
+.profile-button {
+
+  display: inline-block;
+
+  margin-top: 18px;
+
+  padding: 10px 18px;
+
+  background: #003366;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 6px;
+
+  transition: 0.15s;
+
+}
+
+.profile-button:hover {
+
+  background: #0055aa;
+
+}
+
+.contact-section {
+
+  margin: 60px auto;
+
+  width: 80%;
+
+  max-width: 800px;
+
+  background: white;
+
+  padding: 35px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: 0.15s
+}
+
+.contact-title {
+
+  text-align: center;
+
+  font-size: 40px;
+
+  margin-bottom: 30px;
+
+}
+
+#contact-form {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+#contact-form label {
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  margin-bottom: 8px;
+
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+
+  padding: 12px;
+
+  font-size: 16px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 6px;
+
+  margin-bottom: 20px;
+
+  outline: none;
+
+}
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+
+  border-color: #0d1b3d;
+
+}
+
+.submit-button {
+
+  background: #0d1b3d;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px;
+
+  font-size: 18px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition: 0.15s;
+
+}
+
+.submit-button:hover {
+
+  background: #1d3f7a;
+
+}
+
+.contact-section:hover {
+  transform: translateY(-3px);
+}
+
+.footer {
+
+  background-color: #0d1b3d;
+
+  color: white;
+
+  margin-top: 70px;
+
+  padding: 40px 60px 20px;
+
+}
+
+.footer-container {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 40px;
+
+}
+
+.footer-left h2 {
+
+  margin-bottom: 15px;
+
+}
+
+.footer-center {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+.footer-center a {
+
+  color: white;
+
+  text-decoration: none;
+
+  margin-bottom: 10px;
+
+}
+
+.footer-center a:hover {
+
+  color: skyblue;
+
+}
+
+.footer-right p {
+
+  margin-bottom: 10px;
+
+}
+
+.copyright {
+
+  text-align: center;
+
+  margin-top: 20px;
+
+  font-size: 15px;
+
+}
+
+.footer-center-title {
+  margin-bottom: 5px;
+}
+
+
+
+
+
+
+/* Responsive Design */
+/* medi query */
+
+@media (max-width: 768px) {
+
+  /* Header */
+  .header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .left-part {
+    justify-content: center;
+  }
+
+  .school-name {
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .right-part {
+    text-align: center;
+  }
+
+  .location a {
+    font-size: 18px;
+  }
+
+  .address {
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  /* Navigation */
+  .nav-bar {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .nav-bar a {
+    font-size: 17px;
+  }
+
+  /* Hero */
+  .hero-text {
+    width: 90%;
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  /* About */
+
+  .about {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .about-title {
+    font-size: 30px;
+  }
+
+  .about-description {
+    font-size: 18px;
+    padding: 0;
+  }
+
+  /* Departments */
+
+  .department-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .department-name {
+    font-size: 24px;
+  }
+
+  .department-description {
+    font-size: 18px;
+  }
+
+  /* Faculty */
+
+  .faculty-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  /* Contact */
+
+  .contact-section {
+    width: 95%;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .contact-title {
+    font-size: 30px;
+  }
+
+  /* Inputs */
+
+  #contact-form input,
+  #contact-form select,
+  #contact-form textarea {
+    font-size: 16px;
+  }
+
+  /* footer */
+  .footer-container {
+
+    flex-direction: column;
+
+    text-align: center;
+
+  }
+}
